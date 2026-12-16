@@ -1,29 +1,38 @@
-# Hi there! 👋 I'm Boimah G Konah
+# Hi, I'm Boimah G. Konah 👋
 
-I'm a full-stack developer who enjoys building and maintaining
-              websites and web apps. I've worked on both the front-end and
-              back-end of a website, utilizing a variety of technologies and
-              languages.
+**AI Engineer (MSc) · Published AI Researcher · Deep Learning & Computer Vision · Full-Stack Developer**
 
-## Technologies & Tools
+I build AI systems and the software around them — from deep learning models to full-stack web apps. I hold an MSc in Artificial Intelligence from Near East University and a BSc in Software Engineering from Rauf Denktaş University, where I graduated as valedictorian. I'm especially interested in how AI can solve real problems in Liberia and across Africa.
 
-- **Front-end:** HTML, CSS, JavaScript
-- **Back-end:** PHP, Node.js, Python, Ruby, Java
-- **Databases:** MySQL, MongoDB, and more
+📍 Monrovia, Liberia · open to remote and on-site roles in AI/ML engineering, computer vision and full-stack development.
 
-## What I Do
+---
 
-- ✨ Design and create captivating user interfaces.
-- 🔍 Develop and maintain robust back-end logic.
-- 🚀 Utilize a variety of technologies to bring ideas to life.
-- 🔄 Continuously learn and adapt to new technologies.
+## 📚 Research & publications
 
-## Let's Connect!
+- **Classroom Chat Platform in Artificial Intelligence Learning Facilitators** — book chapter in *Artificial Intelligence Learning Facilitators: Creating Smart Education Systems* (CRC Press / Taylor & Francis, 2025). [DOI: 10.1201/9781003621416-11](https://doi.org/10.1201/9781003621416-11)
+- **Automated Insect Species Recognition** — accepted for publication. Compares MobileNetV2 and EfficientNetB0 transfer-learning models for insect image classification.
 
-📫 Feel free to reach out for collaboration, networking, or just a friendly chat!
+## 🚀 Projects
 
-[LinkedIn](https://www.linkedin.com/in/boimah-g-konah-b9956b200/)
-[Instagram](https://www.instagram.com/konaboima/)
-[Facebook](https://www.facebook.com/profile.php?id=100088802136091)
+| Project | What it is | Stack |
+|---|---|---|
+| Automated Insect Species Recognition | CNN classifiers (MobileNetV2, EfficientNetB0) with transfer learning to identify insect species from images | Python, TensorFlow |
+| AI-Powered Solutions for African Development | Ongoing research into AI for healthcare, agriculture, education, telecoms and public services in Africa | Python, ML, data analysis |
+| [Library Management System](https://github.com/BoimahGKonah/LibraryManagemntSystem) | REST API with catalog, authentication, borrowing/returns and reports | C#, ASP.NET Core, EF Core, SQL Server |
+| [InkWell Web App](https://github.com/BoimahGKonah/InkWell-web-App) | Web application | JavaScript |
 
+## 🛠️ Tech stack
 
+- **AI / ML:** Python · TensorFlow · PyTorch · CNNs · Transfer learning · Computer vision · NLP · Jupyter
+- **Full-stack:** JavaScript · Node.js · Express.js · REST APIs · C# · ASP.NET Core · HTML/CSS
+- **Data & tools:** MySQL · MongoDB · SQL Server · Git & GitHub
+
+## 🎓 Education
+
+- **MSc Artificial Intelligence** — Near East University (2024–2026)
+- **BSc Computer Software Engineering** — Rauf Denktaş University (2021–2024), Valedictorian
+
+## 📫 Connect
+
+[Portfolio](https://boimahgkonah.github.io/BoimahGKonah.github.io./) · [LinkedIn](https://www.linkedin.com/in/boimah-g-konah-b9956b200)
