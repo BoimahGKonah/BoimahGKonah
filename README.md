@@ -35,4 +35,4 @@ I build AI systems and the software around them — from deep learning models to
 
 ## 📫 Connect
 
-[Portfolio](https://boimahgkonah.github.io/BoimahGKonah.github.io./) · [LinkedIn](https://www.linkedin.com/in/boimah-g-konah-b9956b200)
+[Portfolio](https://boimahgkonah.github.io/) · [LinkedIn](https://www.linkedin.com/in/boimah-g-konah-b9956b200)
